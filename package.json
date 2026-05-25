@@ -1,0 +1,15 @@
+{
+  "name": "unitprice",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "unitprice": "./src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "check": "node --experimental-strip-types --check src/cli.ts"
+  },
+  "author": "Maya B.",
+  "license": "MIT"
+}
